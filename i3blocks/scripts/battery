@@ -1,0 +1,8 @@
+#!/bin/sh
+BAT=$(/usr/bin/cat /sys/class/power_supply/BAT0/capacity 2>/dev/null)
+STATUS=$(/usr/bin/cat /sys/class/power_supply/BAT0/status 2>/dev/null)
+if [ -z "$BAT" ]; then
+    echo "BAT: AC"
+else
+    echo "BAT: ${BAT}% [$STATUS]"
+fi

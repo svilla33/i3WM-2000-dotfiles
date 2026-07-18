@@ -1,0 +1,56 @@
+# i3blocks config - Windows 2000 Colors
+
+separator_block_width=15
+markup=pango
+
+# Bloques activos (azul Win2K)
+[cpu]
+command=/home/suli/.config/i3blocks/scripts/cpu
+interval=3
+color=#0A246A
+
+[ram]
+command=/home/suli/.config/i3blocks/scripts/ram
+interval=3
+color=#0054E3
+
+[disk]
+command=/home/suli/.config/i3blocks/scripts/disk
+interval=60
+color=#808080
+
+[network]
+command=/home/suli/.config/i3blocks/scripts/network
+interval=10
+color=#0A246A
+
+[ip]
+command=/home/suli/.config/i3blocks/scripts/ip
+interval=10
+color=#0054E3
+
+[volume]
+command=/home/suli/.config/i3blocks/scripts/volume
+interval=1
+signal=10
+color=#808080
+
+[battery]
+command=/home/suli/.config/i3blocks/scripts/battery
+interval=15
+color=#0A246A
+
+[date]
+command=date +'DATE: %d/%m/%Y'
+interval=60
+color=#0054E3
+
+[time]
+command=date +'TIME: %H:%M'
+interval=1
+color=#0A246A
+
+[keyboard]
+command=/home/suli/.config/i3blocks/scripts/keyboard
+interval=once
+color=#808080

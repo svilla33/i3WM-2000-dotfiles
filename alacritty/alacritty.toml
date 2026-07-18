@@ -1,0 +1,38 @@
+[font]
+normal = { family = "MS Gothic", style = "Regular" }
+bold = { family = "MS Gothic", style = "Regular" }
+italic = { family = "MS Gothic", style = "Regular" }
+bold_italic = { family = "MS Gothic", style = "Regular" }
+size = 10
+
+[colors.primary]
+background = "#000000"
+foreground = "#C0C0C0"
+
+[colors.cursor]
+text = "#C0C0C0"
+cursor = "#0A246A"
+
+[colors.normal]
+black   = "#000000"
+red     = "#800000"
+green   = "#008000"
+yellow  = "#808000"
+blue    = "#0A246A"
+magenta = "#800080"
+cyan    = "#008080"
+white   = "#C0C0C0"
+
+[colors.bright]
+black   = "#808080"
+red     = "#FF0000"
+green   = "#00FF00"
+yellow  = "#FFFF00"
+blue    = "#0054E3"
+magenta = "#FF00FF"
+cyan    = "#00FFFF"
+white   = "#FFFFFF"
+
+[window]
+padding.x = 8
+padding.y = 8

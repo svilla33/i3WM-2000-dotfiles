@@ -1,0 +1,2 @@
+#!/bin/sh
+/usr/sbin/df -h / | /usr/bin/awk 'NR==2 { print "DISK: " $3 "/" $2 }'

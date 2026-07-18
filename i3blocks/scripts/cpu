@@ -1,0 +1,4 @@
+#!/bin/sh
+TEMP=$(/usr/sbin/sensors | grep 'Package id 0:' | /usr/bin/awk -F: '{print $2}' | /usr/bin/awk '{print $1}')
+CPU_USAGE=$(/usr/sbin/top -bn1 | /usr/bin/grep "Cpu(s)" | /usr/bin/awk '{printf "%.1f%%", $2+$4}')
+echo "CPU: $CPU_USAGE @ $TEMP"

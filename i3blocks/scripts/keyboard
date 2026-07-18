@@ -1,0 +1,2 @@
+#!/bin/sh
+/usr/bin/setxkbmap -query | /usr/bin/grep layout | /usr/bin/awk '{ printf("KB: %s", toupper($2)) }'

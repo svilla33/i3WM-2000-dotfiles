@@ -1,0 +1,8 @@
+#!/bin/sh
+VOL=$(/usr/sbin/pactl get-sink-volume @DEFAULT_SINK@ | /usr/bin/awk '{print $5}' | /usr/bin/tr -d '%')
+MUTE=$(/usr/sbin/pactl get-sink-mute @DEFAULT_SINK@ | /usr/bin/awk '{print $2}')
+if [ "$MUTE" = "yes" ]; then
+    echo "VOL: MUTE"
+else
+    echo "VOL: ${VOL}%"
+fi

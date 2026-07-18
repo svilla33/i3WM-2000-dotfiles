@@ -1,0 +1,9 @@
+#!/bin/sh
+NET_INFO=$(/usr/sbin/nmcli -t -f TYPE,STATE,CONNECTION device | /usr/bin/grep connected | /usr/bin/head -1)
+TYPE=$(echo "$NET_INFO" | /usr/bin/cut -d: -f1)
+NAME=$(echo "$NET_INFO" | /usr/bin/cut -d: -f3)
+if [ "$TYPE" = "wifi" ]; then
+    echo "WiFi: $NAME"
+else
+    echo "Eth: $NAME"
+fi

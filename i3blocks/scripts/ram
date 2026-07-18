@@ -1,0 +1,2 @@
+#!/bin/sh
+/usr/sbin/free -h | /usr/bin/awk '/Mem:/ { print "RAM: " $7 "/" $2 }'
